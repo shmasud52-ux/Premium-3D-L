@@ -1,18 +1,17 @@
-TUBA — PREMIUM 3D LOVE WEBSITE
+CHERRY BLOSSOM GARDEN
 
-ফাইল:
-- index.html: ওয়েবসাইটের কাঠামো
-- style.css: Premium design ও CSS 3D-style animation
-- script.js: ফুলে ক্লিক, ভাষা পরিবর্তন, তারা ও পাপড়ির animation
+ফিচার:
+- Cherry Blossom গাছ ও ফুলের অ্যানিমেশন
+- প্রজাপতি উড়ে বেড়াবে
+- সন্ধ্যা ও রাতে জোনাকি জ্বলবে
+- সকাল, দুপুর, বিকাল, সন্ধ্যা ও রাতের আলাদা আকাশ/আলো
+- Auto mode-এ প্রতি ১৪ সেকেন্ডে সময়ের দৃশ্য বদলাবে
+- Manual mode-এ নিজের পছন্দমতো সময় নির্বাচন
+- বাংলা ও English ভাষা
 
 ANDROID / ACODE:
-1. Repository থেকে ফাইলগুলো Download করো অথবা ZIP হিসেবে নামাও।
+1. GitHub repository থেকে ZIP ডাউনলোড করো।
 2. Acode-এ ফোল্ডারটি ওপেন করো।
-3. index.html ওপেন করে Preview / Run চাপো।
+3. index.html খুলে Preview / Run চাপো।
 
-কাস্টমাইজ:
-- চিঠির লেখা index.html-এর letter অংশে বদলাও।
-- Tuba নাম index.html-এ edit করো।
-- রং style.css-এর :root অংশে বদলাতে পারো।
-
-কোনো API key বা backend দরকার নেই। এটি static website এবং GitHub Pages-এ প্রকাশ করা যাবে।
+এটি একটি static website; কোনো API key বা Supabase দরকার নেই।
